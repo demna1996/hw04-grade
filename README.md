@@ -1,5 +1,3 @@
-# hw04-grade
-
 
 //100 Score
 Excellent
