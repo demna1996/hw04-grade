@@ -1,20 +1,21 @@
+# hw04-grade
 
-//100 Score
-Excellent
-Score: 100, Grade: A, Result: passed
+## ტერმინალის შედეგი
 
-//51 Score
-Below Average
-Score: 51, Grade: D, Result: passed
+```
+Score: 0, grade: F, not passed. Try again.
+Score: 50, grade: F, not passed. Try again.
+Score: 51, grade: E, passed. You made it.
+Score: 91, grade: A, passed. Excellent!
+Score: 100, grade: A, passed. Excellent!
+```
 
+## ტესტები
 
-//44 Score
-Fail
-Score: 44, Grade: F, Result: not passed
-
-//33Score
-Fail
-Score: 33, Grade: F, Result: not passed
-/1 Score
-Fail
-Score: 1, Grade: F, Result: not passed
+| ქულა | მოსალოდნელი შეფასება | რა დაბეჭდა პროგრამამ                        |
+| ---- | -------------------- | ------------------------------------------- |
+| 0    | F                    | Score: 0, grade: F, not passed. Try again.  |
+| 50   | F                    | Score: 50, grade: F, not passed. Try again. |
+| 51   | E                    | Score: 51, grade: E, passed. You made it.   |
+| 91   | A                    | Score: 91, grade: A, passed. Excellent!     |
+| 100  | A                    | Score: 100, grade: A, passed. Excellent!    |
