@@ -1,42 +1,47 @@
 // grade.js - grade for a score from 0 to 100
-
-const score = 33;
+const score = 87;
 let grade;
 
-if (score < 0 || score > 100) {
-  grade = "Invalid score";
-} else if (score >= 91) {
+if (score >= 91) {
   grade = "A";
 } else if (score >= 81) {
   grade = "B";
 } else if (score >= 71) {
   grade = "C";
-} else if (score >= 51) {
+} else if (score >= 61) {
   grade = "D";
+} else if (score >= 51) {
+  grade = "E";
 } else {
   grade = "F";
 }
 
 const result = score >= 51 ? "passed" : "not passed";
 
+let message;
 switch (grade) {
   case "A":
-    console.log("Excellent");
+    message = "Excellent!";
     break;
   case "B":
-    console.log("Good");
+    message = "Very good!";
     break;
   case "C":
-    console.log("Average");
+    message = "Good job.";
     break;
   case "D":
-    console.log("Below Average");
+    message = "Not bad.";
+    break;
+  case "E":
+    message = "You made it.";
     break;
   case "F":
-    console.log("Fail");
+    message = "Try again.";
     break;
   default:
-    console.log("Invalid grade");
+    message = "Unknown grade.";
+    break;
 }
 
-console.log(`Score: ${score}, Grade: ${grade}, Result: ${result}`);
+console.log(`Score: ${score}, grade: ${grade}, ${result}. ${message}`);
+ 
